@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오딘Q 마케팅 플랜 비용</title>
+<meta name="claude:search" content="오딘Q 제휴 제안서용 마케팅 플랜 매체별 비용 정리표. 배너, 푸쉬·DM·LMS, 매체 광고, 바이럴, 보도기사로 나눈 매체별 비용과 기준, 카테고리 소계와 총액을 한 장의 표로 보여 줌. 청록 포인트의 깔끔한 보고서형 표 페이지.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1b1c);--ink:light-dark(#14201f,#e8f1f0);--mute:light-dark(#5b6b69,#9fb3b1);--line:light-dark(#d9e3e2,#26393a);--teal:light-dark(#0f8b8d,#4fc7c3);--tint:light-dark(#e6f4f3,#163033);--deep:light-dark(#0b4f55,#0b2a2d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#fff}
+header p{margin:0;color:#bfe3e1;font-size:14px}
+h1{font-size:clamp(20px,2.6vw,24px);line-height:1.2;margin:4px 0 12px;font-weight:700;letter-spacing:-.01em}
+.total{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.total b{font-size:clamp(24px,3.4vw,32px);line-height:1.1;font-weight:800;color:#7fe0da;letter-spacing:-.01em}
+.total span{color:#d7efed;font-size:14px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:20px}
+.cats div{background:rgba(255,255,255,.08);border-radius:10px;padding:10px 12px}
+.cats small{display:block;color:#bfe3e1;font-size:12px}
+.cats strong{font-size:16px;font-weight:700}
+</style>
+<header class="band"><div class="wrap">
+  <p>오딘Q - 마케팅 플랜 매체별 비용</p>
+  <h1>총 지원 규모</h1>
+  <div class="total"><b>약 6,933만 ~ 7,040만 원 + @</b></div>
+  <div class="cats" id="cats"></div>
+</div></header>
+
+<style>
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:2px solid var(--ink)}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+td.c{text-align:right;white-space:nowrap;font-weight:700}
+td.n{color:var(--mute);font-size:14px}
+tr.cat td{background:var(--tint);border-bottom:0;padding-block:10px;font-weight:800;color:var(--teal)}
+tr.cat td.c{color:var(--teal)}
+tr.sum td{border-top:2px solid var(--ink);border-bottom:0;font-size:18px;font-weight:800;padding-block:16px}
+tr.sum td.c{color:var(--teal)}
+th+th,td+td{border-left:1px solid color-mix(in srgb,var(--mute) 50%,transparent)}
+@media(max-width:600px){table{font-size:14px}td{padding:10px 8px}th{padding:8px}td.c{white-space:normal}}
+</style>
+<section class="band"><div class="wrap">
+  <div class="scroll">
+    <table>
+      <thead><tr><th>매체</th><th style="text-align:right">비용</th><th>기준 · 비고</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"></section>
+
+<script>
+{
+const D=[
+ {c:"배너",s:"1,200만 원",r:[
+  ["PC 메인 중앙 롤링배너","400만 원","1주 기준"],
+  ["PC 마이룸 메뉴 하단배너","200만 원","1주 기준"],
+  ["PC 마이룸 하단배너","200만 원","1주 기준"],
+  ["모바일 메인 중앙 롤링배너","400만 원","1주 기준 · 배너광고상품 단가 기준 (물품리스트 하단배너는 개편 후 삭제 예정으로 제외)"]]},
+ {c:"푸쉬·DM·LMS",s:"약 1,365만 원",r:[
+  ["플레어레인 웹·앱 푸시","약 1,125만 원","1회 · 알림 구독 기기 약 112.5만 대 (웹 약 97.1만 / 앱 약 15.4만) × 10원"],
+  ["DM (이메일)","-","이메일 수신 동의 회원 약 236만 명 대상 발송"],
+  ["LMS","약 240만 원","1회 · 오딘 이탈 유저 및 경쟁사 유저 타겟 포함 약 10만 명 × 성공 건당 24원"]]},
+ {c:"매체 광고",s:"약 3,825만 원 + @",r:[
+  ["모비온","100만 원","월"],
+  ["구글 검색","약 120만 원","월 · 성과형 (클릭당 과금)"],
+  ["PC방","1,000만 원","월 · 포레런처 300만 / 피카 PC방 400만 / 플레이도넛런처 300만 · 바탕화면 런처 내 배너 및 게임 종료 시 팝업 (플레이도넛은 종료 팝업만)"],
+  ["고클린","약 305만 원","월"],
+  ["유튜버","2,000만 원 + @",""],
+  ["게임 정보 사이트 제휴","약 300만 원","오딘Q 전용 정보 사이트·커뮤니티 발굴 후 사이트별 PV 기준으로 광고비 산정 필요"]]},
+ {c:"바이럴",s:"400만 원",r:[
+  ["인플루언서·블로그·숏폼","400만 원","게임 인플루언서 6건 · 블로그 56건 · 숏폼 5편"]]},
+ {c:"보도기사",s:"143만 ~ 250만 원",r:[
+  ["제휴 보도자료","143만 ~ 250만 원","1회 · 평균 13건 게재 · 자체 배포로 실비용 없음, 보도자료 대행사 이용 기준 환산"]]}
+];
+const e=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+document.getElementById("cats").innerHTML=D.map(g=>`<div><small>${e(g.c)}</small><strong>${e(g.s)}</strong></div>`).join("");
+document.getElementById("rows").innerHTML=D.map(g=>
+  `<tr class="cat"><td>${e(g.c)}</td><td class="c">${e(g.s)}</td><td></td></tr>`+
+  g.r.map(x=>`<tr><td>${e(x[0])}</td><td class="c">${e(x[1])}</td><td class="n">${e(x[2])}</td></tr>`).join("")
+).join("")+`<tr class="sum"><td>합계</td><td class="c">약 6,933만 ~ 7,040만 원 + @</td><td class="n">보도기사 최소~최대 기준</td></tr>`;
+}
+</script>
+</body>
+</html>
